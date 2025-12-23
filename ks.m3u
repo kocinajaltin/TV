@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1,KTV
+#EXTVLCOPT:http-referrer=https://gjirafa.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/index.m3u8
+
+#EXTM3U
+#EXTINF:-1,RTV 21
+#EXTVLCOPT:http-referrer=https://gjirafa.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/index.m3u8
+
+#EXTM3U
+#EXTINF:-1,RTK
+#EXTVLCOPT:http-referrer=https://gjirafa.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://gjvideo-live-xk.gjirafa.net/gjvideo-livestream/98r-d35-487-v6m/index.m3u8
+
+#EXTM3U
+#EXTINF:-1,T7
+#EXTVLCOPT:http-referrer=https://gjirafa.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8
+
+#EXTM3U
+#EXTINF:-1,ATV
+#EXTVLCOPT:http-referrer=https://gjirafa.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/0nj-g63-92x-few/index.m3u8
